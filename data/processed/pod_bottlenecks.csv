@@ -1,0 +1,11 @@
+pod_id,total_orders,avg_c2p,p90_c2p,avg_assignment_delay,avg_pre_pick_wait,avg_picking_duration,avg_post_picking_delay,status
+POD10,1498,14.64,20.88,2.09,0.85,10.85,0.85,Moderate Bottleneck
+POD01,1409,14.5,20.82,2.1,0.85,10.7,0.85,Moderate Bottleneck
+POD05,1441,14.47,20.83,2.06,0.83,10.73,0.85,Moderate Bottleneck
+POD03,1456,14.45,20.66,2.1,0.85,10.64,0.86,Moderate Bottleneck
+POD09,1438,14.36,20.73,2.09,0.85,10.57,0.86,Moderate Bottleneck
+POD08,1471,14.32,20.84,2.07,0.86,10.52,0.86,Normal
+POD07,1486,14.21,20.51,2.07,0.83,10.46,0.84,Normal
+POD06,1484,14.19,20.55,2.07,0.86,10.4,0.85,Normal
+POD02,1449,14.11,20.58,2.04,0.85,10.37,0.85,Normal
+POD04,1434,14.1,20.57,2.04,0.84,10.37,0.85,Normal

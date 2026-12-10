@@ -1,0 +1,501 @@
+sku_id,category,location,movement_class,daily_avg_sales,stockout_rate,stockout_risk,location_review_flag,recommended_location_type
+SKU0472,Chocolates,ZONE-8,Fast Moving,107.46666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0489,FNV,ZONE-7,Fast Moving,91.76666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0329,Water,ZONE-4,Fast Moving,68.46666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0387,Water,ZONE-7,Fast Moving,66.46666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0236,Beverages,ZONE-5,Fast Moving,61.766666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0410,Beverages,ZONE-3,Fast Moving,65.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0432,Beverages,ZONE-4,Fast Moving,62.166666666666664,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0456,Household,ZONE-6,Fast Moving,99.5,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0338,Water,ZONE-5,Fast Moving,108.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0264,Dairy,ZONE-1,Fast Moving,83.6,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0205,Chocolates,ZONE-1,Fast Moving,53.46666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0359,FNV,ZONE-5,Fast Moving,37.266666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0442,Chips,ZONE-4,Fast Moving,48.93333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0045,Dairy,ZONE-6,Fast Moving,39.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0118,Chocolates,ZONE-1,Fast Moving,36.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0336,Ice Cream,ZONE-2,Fast Moving,43.4,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0166,Chips,ZONE-6,Fast Moving,59.233333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0063,Dairy,ZONE-2,Fast Moving,34.9,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0237,Household,ZONE-10,Fast Moving,51.46666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0438,Chocolates,ZONE-5,Fast Moving,65.03333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0257,FNV,ZONE-3,Fast Moving,35.36666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0339,FNV,ZONE-4,Fast Moving,35.166666666666664,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0495,Chips,ZONE-6,Fast Moving,35.166666666666664,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0403,Beverages,ZONE-8,Fast Moving,43.53333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0249,Water,ZONE-7,Fast Moving,38.96666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0271,Water,ZONE-2,Fast Moving,32.86666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0479,Household,ZONE-6,Fast Moving,50.833333333333336,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0146,Household,ZONE-3,Fast Moving,32.266666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0009,Ice Cream,ZONE-6,Fast Moving,28.4,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0196,Chips,ZONE-5,Fast Moving,39.2,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0002,Water,ZONE-1,Fast Moving,44.63333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0232,Dairy,ZONE-8,Fast Moving,42.56666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0482,Chocolates,ZONE-6,Fast Moving,39.93333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0398,Dairy,ZONE-9,Fast Moving,25.166666666666668,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0477,Chocolates,ZONE-1,Fast Moving,27.833333333333332,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0213,Ice Cream,ZONE-2,Fast Moving,27.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0021,Chips,ZONE-2,Fast Moving,25.833333333333332,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0114,Ice Cream,ZONE-5,Fast Moving,28.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0056,FNV,ZONE-2,Fast Moving,28.866666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0088,Household,ZONE-8,Fast Moving,21.133333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0112,Water,ZONE-2,Fast Moving,49.2,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0092,Chocolates,ZONE-8,Fast Moving,24.5,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0273,Chips,ZONE-10,Fast Moving,20.8,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0096,Beverages,ZONE-5,Fast Moving,34.93333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0444,Chocolates,ZONE-8,Fast Moving,23.6,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0413,Chocolates,ZONE-9,Fast Moving,28.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0204,Biscuits,ZONE-8,Fast Moving,24.966666666666665,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0031,Beverages,ZONE-4,Fast Moving,27.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0298,Chocolates,ZONE-8,Fast Moving,28.266666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0347,Chips,ZONE-8,Fast Moving,26.166666666666668,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0157,Dairy,ZONE-6,Fast Moving,21.866666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0167,Beverages,ZONE-9,Fast Moving,34.0,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0052,Biscuits,ZONE-5,Fast Moving,18.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0474,Chocolates,ZONE-2,Fast Moving,17.333333333333332,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0060,Dairy,ZONE-3,Fast Moving,22.333333333333332,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0191,Beverages,ZONE-9,Fast Moving,25.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0120,FNV,ZONE-4,Fast Moving,20.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0294,Dairy,ZONE-9,Fast Moving,18.533333333333335,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0285,Water,ZONE-7,Fast Moving,24.866666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0216,Household,ZONE-3,Fast Moving,27.8,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0066,Ice Cream,ZONE-6,Fast Moving,15.266666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0390,Dairy,ZONE-5,Fast Moving,18.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0377,Ice Cream,ZONE-6,Fast Moving,22.333333333333332,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0408,Dairy,ZONE-4,Fast Moving,16.866666666666667,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0389,Chips,ZONE-6,Fast Moving,15.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0446,Beverages,ZONE-3,Fast Moving,16.333333333333332,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0198,Chocolates,ZONE-3,Fast Moving,14.9,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0266,Ice Cream,ZONE-1,Fast Moving,129.03333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0190,Beverages,ZONE-8,Fast Moving,39.9,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0068,Household,ZONE-3,Fast Moving,15.666666666666666,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0284,Chips,ZONE-1,Fast Moving,32.36666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0016,Biscuits,ZONE-9,Fast Moving,14.8,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0422,Biscuits,ZONE-6,Fast Moving,28.833333333333332,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0267,Chips,ZONE-8,Fast Moving,31.4,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0356,Chips,ZONE-6,Fast Moving,19.033333333333335,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0368,Beverages,ZONE-1,Fast Moving,13.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0395,Biscuits,ZONE-3,Fast Moving,21.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0097,Dairy,ZONE-4,Fast Moving,16.8,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0328,Chips,ZONE-1,Fast Moving,21.133333333333333,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0222,Dairy,ZONE-5,Fast Moving,12.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0013,Beverages,ZONE-10,Fast Moving,12.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0464,Beverages,ZONE-3,Fast Moving,12.766666666666667,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0136,Chocolates,ZONE-2,Fast Moving,44.666666666666664,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0156,Chips,ZONE-9,Fast Moving,12.8,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0235,Household,ZONE-1,Fast Moving,12.833333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0311,Dairy,ZONE-3,Fast Moving,18.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0087,Chocolates,ZONE-3,Fast Moving,13.466666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0014,FNV,ZONE-9,Fast Moving,13.266666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0302,Dairy,ZONE-5,Fast Moving,25.966666666666665,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0184,Household,ZONE-3,Fast Moving,17.9,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0049,Biscuits,ZONE-1,Fast Moving,35.9,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0169,Ice Cream,ZONE-2,Fast Moving,56.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0483,Dairy,ZONE-5,Fast Moving,18.9,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0467,Ice Cream,ZONE-10,Fast Moving,65.13333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0214,Ice Cream,ZONE-5,Fast Moving,10.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0176,FNV,ZONE-4,Fast Moving,12.2,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0251,Dairy,ZONE-10,Fast Moving,14.6,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0308,Beverages,ZONE-4,Fast Moving,16.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0181,FNV,ZONE-3,Fast Moving,19.833333333333332,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0227,Water,ZONE-6,Fast Moving,13.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0150,Water,ZONE-2,Fast Moving,10.566666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0252,Chocolates,ZONE-4,Fast Moving,18.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0411,Biscuits,ZONE-10,Fast Moving,23.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0083,Chips,ZONE-8,Fast Moving,9.633333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0202,Household,ZONE-4,Fast Moving,9.4,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0003,Dairy,ZONE-3,Fast Moving,29.3,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0460,Water,ZONE-1,Fast Moving,14.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0248,Ice Cream,ZONE-4,Fast Moving,19.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0228,Chips,ZONE-5,Fast Moving,9.133333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0012,Dairy,ZONE-7,Fast Moving,14.4,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0058,Biscuits,ZONE-6,Fast Moving,31.133333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0142,Beverages,ZONE-7,Fast Moving,10.0,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0419,Chocolates,ZONE-9,Fast Moving,15.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0102,Ice Cream,ZONE-7,Fast Moving,14.766666666666667,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0286,Ice Cream,ZONE-8,Fast Moving,13.733333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0309,Biscuits,ZONE-3,Fast Moving,11.766666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0197,Dairy,ZONE-9,Fast Moving,19.066666666666666,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0468,Water,ZONE-7,Fast Moving,9.166666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0396,Chips,ZONE-7,Fast Moving,22.566666666666666,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0224,Dairy,ZONE-2,Fast Moving,10.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0279,Ice Cream,ZONE-2,Fast Moving,14.666666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0331,FNV,ZONE-9,Fast Moving,20.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0421,Ice Cream,ZONE-4,Fast Moving,13.566666666666666,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0394,Chocolates,ZONE-6,Fast Moving,40.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0424,Water,ZONE-10,Fast Moving,12.4,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0383,FNV,ZONE-5,Fast Moving,8.566666666666666,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0130,Chips,ZONE-5,Fast Moving,12.133333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0110,Chocolates,ZONE-7,Fast Moving,16.266666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0430,Household,ZONE-5,Fast Moving,7.7,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0439,Dairy,ZONE-10,Fast Moving,17.533333333333335,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0178,Ice Cream,ZONE-6,Fast Moving,7.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0173,Chocolates,ZONE-4,Fast Moving,15.3,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0443,Chocolates,ZONE-10,Fast Moving,13.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0065,Biscuits,ZONE-2,Fast Moving,8.033333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0382,Chocolates,ZONE-2,Fast Moving,8.566666666666666,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0369,Beverages,ZONE-9,Fast Moving,9.566666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0343,Dairy,ZONE-5,Fast Moving,7.166666666666667,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0144,FNV,ZONE-9,Fast Moving,8.466666666666667,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0445,Household,ZONE-6,Fast Moving,15.633333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0219,Beverages,ZONE-7,Fast Moving,8.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0397,Water,ZONE-7,Fast Moving,7.933333333333334,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0168,Biscuits,ZONE-5,Fast Moving,12.333333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0372,Household,ZONE-5,Fast Moving,9.2,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0435,Water,ZONE-6,Fast Moving,38.03333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0379,Water,ZONE-9,Fast Moving,17.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0233,Water,ZONE-7,Fast Moving,10.766666666666667,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0170,FNV,ZONE-8,Fast Moving,29.2,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0361,Dairy,ZONE-1,Fast Moving,23.7,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0090,Biscuits,ZONE-5,Fast Moving,7.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0496,Chocolates,ZONE-1,Fast Moving,9.6,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0077,Dairy,ZONE-9,Fast Moving,7.433333333333334,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0450,Water,ZONE-5,Fast Moving,16.166666666666668,3.3333333333333335,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0448,Chips,ZONE-5,Fast Moving,6.633333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0497,Household,ZONE-1,Fast Moving,7.733333333333333,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0076,Dairy,ZONE-5,Fast Moving,11.733333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0094,Dairy,ZONE-1,Fast Moving,6.8,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0081,Beverages,ZONE-7,Fast Moving,17.3,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0352,Ice Cream,ZONE-8,Fast Moving,10.233333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0101,Beverages,ZONE-8,Fast Moving,17.5,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0376,Ice Cream,ZONE-7,Fast Moving,21.666666666666668,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0470,Chocolates,ZONE-4,Fast Moving,28.633333333333333,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0023,Household,ZONE-10,Fast Moving,7.133333333333334,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0075,Chips,ZONE-4,Fast Moving,8.0,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0255,Chips,ZONE-2,Fast Moving,12.166666666666666,3.3333333333333335,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0463,Ice Cream,ZONE-4,Fast Moving,14.066666666666666,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0243,Household,ZONE-4,Fast Moving,9.6,0.0,Low Risk,Review current location for pick accessibility,Accessible picking location + demand monitoring
+SKU0186,Beverages,ZONE-10,Fast Moving,10.1,0.0,Low Risk,Review current location for pick accessibility,Prime picking location + frequent availability monitoring
+SKU0133,Water,ZONE-1,Fast Moving,6.966666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0135,Beverages,ZONE-6,Fast Moving,6.866666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0319,Chocolates,ZONE-6,Fast Moving,21.5,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0154,Chips,ZONE-9,Fast Moving,6.166666666666667,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0441,Ice Cream,ZONE-4,Fast Moving,7.433333333333334,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0399,Biscuits,ZONE-5,Fast Moving,7.366666666666666,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0276,FNV,ZONE-8,Fast Moving,8.666666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0121,Biscuits,ZONE-7,Fast Moving,7.733333333333333,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0353,Chocolates,ZONE-10,Fast Moving,7.933333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0300,Biscuits,ZONE-8,Fast Moving,14.0,3.3333333333333335,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0301,Chips,ZONE-1,Fast Moving,10.4,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0037,Water,ZONE-8,Fast Moving,10.233333333333333,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0055,Water,ZONE-8,Fast Moving,5.8,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0183,Chips,ZONE-5,Fast Moving,8.8,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0334,Dairy,ZONE-10,Fast Moving,14.2,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0275,Ice Cream,ZONE-10,Fast Moving,6.3,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0465,Household,ZONE-8,Fast Moving,6.366666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0374,Chips,ZONE-8,Fast Moving,20.233333333333334,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0360,Household,ZONE-3,Fast Moving,8.8,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0449,Chips,ZONE-6,Fast Moving,7.833333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0011,Dairy,ZONE-3,Fast Moving,18.266666666666666,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0127,Household,ZONE-3,Fast Moving,7.466666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0404,Ice Cream,ZONE-1,Fast Moving,6.433333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0289,Beverages,ZONE-1,Fast Moving,5.0,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0189,Beverages,ZONE-2,Fast Moving,7.466666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0307,Chocolates,ZONE-4,Fast Moving,8.066666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0122,Household,ZONE-10,Fast Moving,9.9,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0242,Beverages,ZONE-5,Fast Moving,8.533333333333333,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0362,Ice Cream,ZONE-8,Fast Moving,9.0,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0428,Water,ZONE-9,Fast Moving,9.266666666666667,3.3333333333333335,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0147,Water,ZONE-2,Fast Moving,6.133333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0208,Household,ZONE-4,Fast Moving,8.1,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0498,Water,ZONE-6,Fast Moving,6.1,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0367,Chocolates,ZONE-7,Fast Moving,26.866666666666667,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0001,Chocolates,ZONE-5,Fast Moving,6.166666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0335,Ice Cream,ZONE-7,Fast Moving,8.1,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0429,Ice Cream,ZONE-2,Fast Moving,7.933333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0201,Chips,ZONE-4,Fast Moving,5.733333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0384,Ice Cream,ZONE-4,Fast Moving,5.633333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0210,Chips,ZONE-4,Fast Moving,8.7,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0217,Household,ZONE-7,Fast Moving,4.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0458,Household,ZONE-9,Fast Moving,4.6,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0317,Dairy,ZONE-8,Fast Moving,7.0,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0386,Biscuits,ZONE-3,Fast Moving,5.266666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0079,Chips,ZONE-10,Fast Moving,22.6,3.3333333333333335,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0199,Biscuits,ZONE-7,Fast Moving,5.7,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0195,Household,ZONE-3,Fast Moving,8.6,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0220,Beverages,ZONE-5,Fast Moving,10.933333333333334,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0318,Beverages,ZONE-10,Fast Moving,9.8,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0375,Water,ZONE-7,Fast Moving,4.233333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0417,Beverages,ZONE-2,Fast Moving,7.0,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0187,Water,ZONE-9,Fast Moving,16.0,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0478,Biscuits,ZONE-3,Fast Moving,10.166666666666666,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0288,Chips,ZONE-5,Fast Moving,5.966666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0426,Ice Cream,ZONE-6,Fast Moving,6.066666666666666,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0274,Chips,ZONE-2,Fast Moving,9.033333333333333,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0017,Dairy,ZONE-2,Fast Moving,3.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0151,Chocolates,ZONE-4,Fast Moving,4.0,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0089,Dairy,ZONE-6,Fast Moving,7.966666666666667,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0164,Ice Cream,ZONE-3,Fast Moving,4.4,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0158,Chips,ZONE-1,Fast Moving,8.266666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0221,Water,ZONE-6,Fast Moving,11.0,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0179,Water,ZONE-2,Fast Moving,3.9,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0139,Household,ZONE-10,Fast Moving,7.766666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0322,Chocolates,ZONE-8,Fast Moving,7.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0172,Water,ZONE-2,Fast Moving,19.7,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0103,Beverages,ZONE-1,Fast Moving,24.066666666666666,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0378,Chocolates,ZONE-6,Fast Moving,3.566666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0452,FNV,ZONE-8,Fast Moving,7.033333333333333,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0084,Ice Cream,ZONE-4,Fast Moving,25.466666666666665,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0400,Beverages,ZONE-8,Fast Moving,28.5,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0277,Beverages,ZONE-5,Fast Moving,4.6,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0370,Ice Cream,ZONE-2,Fast Moving,17.9,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0165,Chips,ZONE-9,Fast Moving,4.7,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0225,Chips,ZONE-5,Fast Moving,4.066666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0250,Dairy,ZONE-5,Fast Moving,5.533333333333333,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0494,Water,ZONE-9,Fast Moving,4.5,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0043,Water,ZONE-8,Fast Moving,4.4,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0420,Water,ZONE-4,Fast Moving,5.433333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0247,Chips,ZONE-5,Fast Moving,17.266666666666666,3.3333333333333335,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0140,Ice Cream,ZONE-6,Fast Moving,3.5,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0033,Ice Cream,ZONE-6,Fast Moving,6.166666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0431,Dairy,ZONE-9,Fast Moving,3.8333333333333335,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0340,Water,ZONE-8,Fast Moving,5.6,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0035,Chocolates,ZONE-7,Fast Moving,5.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0004,Ice Cream,ZONE-2,Fast Moving,3.433333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0281,Chips,ZONE-6,Fast Moving,5.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0254,Chips,ZONE-4,Fast Moving,8.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0258,Chocolates,ZONE-9,Fast Moving,6.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0263,FNV,ZONE-10,Fast Moving,8.733333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0143,Dairy,ZONE-4,Fast Moving,5.7,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0234,Beverages,ZONE-5,Fast Moving,9.466666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0040,Household,ZONE-4,Fast Moving,3.3666666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0499,Water,ZONE-4,Fast Moving,16.933333333333334,3.3333333333333335,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0149,Chips,ZONE-3,Fast Moving,18.6,3.3333333333333335,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0269,Ice Cream,ZONE-9,Fast Moving,6.733333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0287,Chocolates,ZONE-3,Fast Moving,3.6666666666666665,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0117,Water,ZONE-9,Fast Moving,3.7666666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0358,Biscuits,ZONE-4,Fast Moving,8.433333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0314,Water,ZONE-5,Fast Moving,3.3666666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0074,Dairy,ZONE-10,Fast Moving,3.3333333333333335,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0070,Chips,ZONE-7,Fast Moving,3.1666666666666665,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0392,Water,ZONE-8,Fast Moving,4.866666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0029,Beverages,ZONE-8,Fast Moving,3.4,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0405,Beverages,ZONE-5,Fast Moving,3.033333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0341,Beverages,ZONE-2,Fast Moving,5.066666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0345,Biscuits,ZONE-10,Fast Moving,10.9,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0155,Ice Cream,ZONE-2,Fast Moving,3.2333333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0229,Dairy,ZONE-10,Fast Moving,18.166666666666668,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0223,FNV,ZONE-7,Fast Moving,12.2,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0026,Chocolates,ZONE-9,Fast Moving,6.7,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0282,Ice Cream,ZONE-8,Fast Moving,4.5,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0412,Beverages,ZONE-2,Fast Moving,8.366666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0371,FNV,ZONE-5,Fast Moving,12.433333333333334,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0490,Beverages,ZONE-1,Fast Moving,3.433333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0296,Biscuits,ZONE-1,Fast Moving,3.4,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0106,Chocolates,ZONE-4,Fast Moving,3.2,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0231,FNV,ZONE-10,Fast Moving,4.2,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0034,Household,ZONE-10,Fast Moving,4.166666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0188,Water,ZONE-2,Fast Moving,13.266666666666667,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0407,Chips,ZONE-1,Fast Moving,2.7333333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0484,Household,ZONE-4,Fast Moving,4.066666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0193,Chocolates,ZONE-3,Fast Moving,2.466666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0192,Water,ZONE-7,Fast Moving,5.366666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0145,Dairy,ZONE-5,Fast Moving,7.433333333333334,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0457,Beverages,ZONE-4,Fast Moving,3.466666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0115,Chocolates,ZONE-2,Fast Moving,2.966666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0332,Ice Cream,ZONE-9,Fast Moving,5.9,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0350,Chocolates,ZONE-9,Fast Moving,19.6,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0241,FNV,ZONE-2,Fast Moving,3.433333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0491,Dairy,ZONE-2,Fast Moving,4.033333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0320,Biscuits,ZONE-1,Fast Moving,8.766666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0272,Beverages,ZONE-1,Fast Moving,11.266666666666667,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0253,Beverages,ZONE-2,Fast Moving,3.6,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0194,Water,ZONE-9,Fast Moving,12.566666666666666,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0062,Household,ZONE-6,Fast Moving,4.066666666666666,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0161,Biscuits,ZONE-6,Fast Moving,3.033333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0401,Chips,ZONE-10,Fast Moving,7.1,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0116,Chocolates,ZONE-9,Fast Moving,11.0,0.0,Low Risk,No immediate location priority,Standard picking location + periodic review
+SKU0500,FNV,ZONE-4,Fast Moving,4.966666666666667,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0174,Dairy,ZONE-9,Fast Moving,3.933333333333333,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0440,Chocolates,ZONE-4,Fast Moving,3.7,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0293,Beverages,ZONE-8,Fast Moving,4.3,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0159,Chips,ZONE-4,Fast Moving,6.2,0.0,Low Risk,No immediate location priority,Monitor demand variability + adjust replenishment
+SKU0125,Water,ZONE-7,Fast Moving,2.4,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0466,Water,ZONE-5,Fast Moving,3.8,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0148,Chips,ZONE-2,Fast Moving,7.933333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0048,Water,ZONE-4,Fast Moving,4.866666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0462,Ice Cream,ZONE-7,Fast Moving,2.7333333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0028,Household,ZONE-7,Fast Moving,2.066666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0348,Dairy,ZONE-2,Fast Moving,7.833333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0200,Dairy,ZONE-1,Fast Moving,2.933333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0256,Beverages,ZONE-8,Fast Moving,2.6,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0239,Biscuits,ZONE-5,Fast Moving,3.1,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0409,Biscuits,ZONE-8,Fast Moving,5.666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0418,Household,ZONE-9,Fast Moving,4.8,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0363,Chips,ZONE-5,Fast Moving,5.266666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0047,Chips,ZONE-7,Fast Moving,4.033333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0299,Biscuits,ZONE-3,Fast Moving,2.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0436,Biscuits,ZONE-8,Fast Moving,3.5,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0104,Chips,ZONE-5,Fast Moving,4.7,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0327,FNV,ZONE-3,Fast Moving,3.8666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0433,Chips,ZONE-3,Fast Moving,2.2,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0073,Household,ZONE-6,Fast Moving,3.1666666666666665,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0153,Beverages,ZONE-10,Fast Moving,2.3333333333333335,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0128,Chocolates,ZONE-6,Fast Moving,3.6333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0211,Biscuits,ZONE-6,Fast Moving,7.033333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0185,FNV,ZONE-2,Fast Moving,6.066666666666666,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0406,Chips,ZONE-3,Fast Moving,3.566666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0099,Beverages,ZONE-6,Fast Moving,7.333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0030,Ice Cream,ZONE-3,Fast Moving,1.9666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0325,Household,ZONE-2,Fast Moving,2.3333333333333335,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0126,Chocolates,ZONE-6,Fast Moving,1.6,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0072,Chocolates,ZONE-8,Fast Moving,2.3333333333333335,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0473,Ice Cream,ZONE-2,Fast Moving,7.333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0291,Household,ZONE-5,Fast Moving,4.066666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0067,Dairy,ZONE-1,Fast Moving,16.666666666666668,3.3333333333333335,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0292,FNV,ZONE-8,Fast Moving,3.8,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0469,Ice Cream,ZONE-4,Fast Moving,1.9,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0290,Biscuits,ZONE-7,Fast Moving,4.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0480,Chips,ZONE-8,Fast Moving,10.766666666666667,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0162,FNV,ZONE-4,Fast Moving,2.0,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0459,Chocolates,ZONE-4,Fast Moving,2.7333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0454,Chips,ZONE-5,Fast Moving,7.566666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0364,Chocolates,ZONE-3,Fast Moving,2.6666666666666665,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0313,Household,ZONE-10,Fast Moving,3.4,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0024,Chips,ZONE-6,Fast Moving,9.466666666666667,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0091,Chips,ZONE-4,Fast Moving,36.93333333333333,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0119,Beverages,ZONE-3,Fast Moving,7.066666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0203,Household,ZONE-7,Medium Moving,1.5,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0485,Biscuits,ZONE-3,Fast Moving,1.6666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0416,Biscuits,ZONE-7,Fast Moving,2.1333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0078,Beverages,ZONE-7,Fast Moving,4.9,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0455,Water,ZONE-10,Fast Moving,2.1,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0265,Biscuits,ZONE-9,Fast Moving,2.533333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0057,Biscuits,ZONE-3,Fast Moving,4.2,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0414,Chips,ZONE-10,Fast Moving,3.6333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0038,Household,ZONE-5,Fast Moving,2.5,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0493,FNV,ZONE-1,Fast Moving,3.9,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0098,FNV,ZONE-6,Fast Moving,4.466666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0381,Ice Cream,ZONE-2,Fast Moving,4.666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0427,Household,ZONE-1,Fast Moving,1.6333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0330,FNV,ZONE-4,Fast Moving,4.5,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0039,Biscuits,ZONE-1,Medium Moving,1.2333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0451,Household,ZONE-6,Fast Moving,5.466666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0134,Household,ZONE-10,Fast Moving,3.1,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0046,Beverages,ZONE-9,Medium Moving,1.4,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0471,Household,ZONE-8,Fast Moving,3.7666666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0278,Household,ZONE-7,Fast Moving,1.5333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0270,Beverages,ZONE-1,Fast Moving,5.166666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0071,Household,ZONE-4,Fast Moving,2.0,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0108,Household,ZONE-4,Fast Moving,3.8,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0312,Chocolates,ZONE-3,Fast Moving,3.466666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0244,Water,ZONE-1,Medium Moving,1.4666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0238,Biscuits,ZONE-2,Medium Moving,1.4666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0041,Ice Cream,ZONE-3,Fast Moving,2.4,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0123,Ice Cream,ZONE-4,Fast Moving,12.733333333333333,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0069,Household,ZONE-2,Fast Moving,2.1,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0036,Biscuits,ZONE-4,Fast Moving,3.8666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0027,Water,ZONE-1,Fast Moving,15.9,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0022,FNV,ZONE-3,Fast Moving,4.266666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0152,Biscuits,ZONE-2,Fast Moving,16.933333333333334,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0082,Beverages,ZONE-1,Fast Moving,4.066666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0160,Biscuits,ZONE-1,Fast Moving,3.066666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0064,Ice Cream,ZONE-7,Fast Moving,7.433333333333334,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0349,Beverages,ZONE-7,Fast Moving,4.8,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0230,Water,ZONE-7,Medium Moving,1.1,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0268,Chips,ZONE-9,Fast Moving,3.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0453,Beverages,ZONE-7,Fast Moving,4.4,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0304,Household,ZONE-5,Fast Moving,2.1333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0080,Dairy,ZONE-9,Fast Moving,4.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0337,Chocolates,ZONE-10,Medium Moving,1.3,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0393,Dairy,ZONE-3,Fast Moving,2.5,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0141,Chips,ZONE-3,Fast Moving,6.833333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0015,Ice Cream,ZONE-9,Medium Moving,1.4666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0354,Household,ZONE-9,Fast Moving,2.1,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0324,Beverages,ZONE-9,Fast Moving,1.8666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0042,Biscuits,ZONE-9,Medium Moving,1.3666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0357,Chips,ZONE-4,Fast Moving,17.266666666666666,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0391,Ice Cream,ZONE-1,Medium Moving,1.2666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0020,Ice Cream,ZONE-5,Fast Moving,2.0,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0344,Water,ZONE-2,Fast Moving,5.533333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0240,Biscuits,ZONE-5,Fast Moving,1.6666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0323,FNV,ZONE-9,Fast Moving,2.3666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0131,Household,ZONE-4,Fast Moving,2.066666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0366,FNV,ZONE-7,Fast Moving,5.166666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0321,Biscuits,ZONE-8,Medium Moving,0.9333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0487,Ice Cream,ZONE-7,Fast Moving,4.0,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0280,Dairy,ZONE-8,Medium Moving,1.4,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0297,FNV,ZONE-3,Fast Moving,1.8,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0008,Dairy,ZONE-1,Fast Moving,4.933333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0316,Chips,ZONE-6,Medium Moving,1.2333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0051,Water,ZONE-5,Fast Moving,9.7,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0303,Chips,ZONE-4,Fast Moving,7.366666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0283,Beverages,ZONE-1,Fast Moving,11.833333333333334,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0447,Household,ZONE-10,Fast Moving,7.133333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0093,Chocolates,ZONE-8,Fast Moving,2.8666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0061,Chocolates,ZONE-6,Fast Moving,9.033333333333333,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0333,Chips,ZONE-9,Medium Moving,1.1666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0212,Chips,ZONE-7,Fast Moving,1.9333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0050,Dairy,ZONE-2,Medium Moving,1.4333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0437,Chips,ZONE-3,Fast Moving,2.6,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0010,Water,ZONE-5,Medium Moving,0.8666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0488,Ice Cream,ZONE-1,Fast Moving,1.7666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0086,Household,ZONE-7,Fast Moving,3.0,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0262,Beverages,ZONE-5,Medium Moving,0.9666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0019,Biscuits,ZONE-7,Fast Moving,6.566666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0365,Ice Cream,ZONE-10,Fast Moving,3.933333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0461,Beverages,ZONE-7,Fast Moving,4.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0085,Chocolates,ZONE-3,Medium Moving,0.8333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0259,FNV,ZONE-4,Fast Moving,7.8,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0032,Chocolates,ZONE-10,Fast Moving,2.4,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0245,Chips,ZONE-3,Medium Moving,1.0666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0054,FNV,ZONE-6,Medium Moving,1.5,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0295,Dairy,ZONE-7,Fast Moving,2.0,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0402,Chips,ZONE-10,Fast Moving,3.7,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0138,Dairy,ZONE-8,Fast Moving,2.7333333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0346,Beverages,ZONE-1,Fast Moving,6.133333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0018,FNV,ZONE-3,Medium Moving,0.6666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0129,Chips,ZONE-6,Medium Moving,0.7333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0180,Biscuits,ZONE-7,Fast Moving,2.2,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0355,Ice Cream,ZONE-2,Medium Moving,0.9,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0059,Water,ZONE-10,Fast Moving,11.566666666666666,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0025,Beverages,ZONE-7,Fast Moving,5.5,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0111,Chips,ZONE-2,Slow Moving,0.5,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0124,FNV,ZONE-2,Fast Moving,3.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0007,Chocolates,ZONE-5,Medium Moving,1.0,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0215,Chocolates,ZONE-4,Fast Moving,3.966666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0095,Ice Cream,ZONE-9,Fast Moving,11.666666666666666,3.3333333333333335,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0260,FNV,ZONE-6,Fast Moving,2.1,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0053,FNV,ZONE-8,Fast Moving,5.333333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0006,Beverages,ZONE-7,Fast Moving,2.566666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0107,Chocolates,ZONE-2,Fast Moving,2.2666666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0475,Ice Cream,ZONE-3,Medium Moving,0.7666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0326,FNV,ZONE-2,Fast Moving,1.9,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0177,Dairy,ZONE-2,Medium Moving,1.0333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0425,Household,ZONE-10,Fast Moving,1.5666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0380,Chips,ZONE-6,Fast Moving,6.033333333333333,0.0,Low Risk,No immediate location priority,Peripheral location + basic replenishment
+SKU0481,FNV,ZONE-10,Fast Moving,8.4,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0415,Dairy,ZONE-5,Slow Moving,0.4666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0315,Water,ZONE-5,Fast Moving,7.066666666666666,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0385,Water,ZONE-2,Fast Moving,2.0,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0486,Biscuits,ZONE-4,Slow Moving,0.43333333333333335,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0373,Ice Cream,ZONE-8,Fast Moving,1.5333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0423,Dairy,ZONE-10,Fast Moving,5.666666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0113,Water,ZONE-9,Medium Moving,1.3,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0476,Beverages,ZONE-3,Fast Moving,2.2333333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0218,Beverages,ZONE-6,Fast Moving,2.2333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0492,Chips,ZONE-4,Medium Moving,0.9,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0207,Chocolates,ZONE-7,Fast Moving,1.9,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0226,Dairy,ZONE-6,Fast Moving,3.433333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0163,Chocolates,ZONE-3,Medium Moving,1.0666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0434,Beverages,ZONE-7,Fast Moving,1.6666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0105,Ice Cream,ZONE-6,Fast Moving,5.466666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0005,Chocolates,ZONE-1,Fast Moving,2.933333333333333,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0246,Water,ZONE-1,Fast Moving,3.066666666666667,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0310,Household,ZONE-7,Fast Moving,1.7333333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0182,FNV,ZONE-3,Fast Moving,6.0,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0351,Ice Cream,ZONE-9,Medium Moving,1.5,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0342,Chocolates,ZONE-6,Fast Moving,3.0,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0132,Household,ZONE-10,Fast Moving,2.0,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0206,Beverages,ZONE-5,Medium Moving,1.1,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0209,Water,ZONE-4,Fast Moving,3.7333333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0261,FNV,ZONE-10,Fast Moving,3.3666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0137,FNV,ZONE-3,Fast Moving,5.133333333333334,0.0,Low Risk,No immediate location priority,Moderate stock control + periodic review
+SKU0388,Beverages,ZONE-8,Slow Moving,0.26666666666666666,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0305,FNV,ZONE-8,Medium Moving,1.0666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0171,Chocolates,ZONE-5,Medium Moving,1.0333333333333334,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0100,Chips,ZONE-2,Medium Moving,0.9333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0044,Chocolates,ZONE-1,Fast Moving,1.5666666666666667,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0109,Beverages,ZONE-1,Fast Moving,1.7,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0306,Chocolates,ZONE-10,Slow Moving,0.2,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment
+SKU0175,Chips,ZONE-4,Medium Moving,1.3333333333333333,0.0,Low Risk,No immediate location priority,Minimise excess inventory + demand-based replenishment

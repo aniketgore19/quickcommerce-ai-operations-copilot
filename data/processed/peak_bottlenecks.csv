@@ -1,0 +1,3 @@
+period,total_orders,avg_c2p,avg_assignment_delay,avg_pre_pick_wait,avg_picking_duration,avg_post_picking_delay
+Non-Peak,3573,13.04,1.4,0.86,9.93,0.85
+Peak,10993,14.75,2.29,0.84,10.77,0.85

@@ -1,0 +1,5 @@
+order_size,total_orders,avg_c2p,avg_picking_duration,avg_assignment_delay
+Small,3656,9.27,5.47,2.09
+Medium,3620,12.6,8.84,2.06
+Large,4873,16.66,12.88,2.08
+Very Large,2417,19.92,16.16,2.07

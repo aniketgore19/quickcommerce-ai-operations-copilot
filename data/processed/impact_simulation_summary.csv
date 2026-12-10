@@ -1,0 +1,6 @@
+scenario,avg_c2p,median_c2p,p90_c2p,avg_time_saved,reduction_percentage,total_order_minutes_saved
+Baseline,14.33,14.12,20.7,0.0,0.0,0.0
+SKU Slotting,13.28,13.07,19.06,1.06,7.37,15382.64
+Peak Staffing,13.99,13.77,20.24,0.35,2.41,5042.36
+Process Coordination,14.08,13.85,20.44,0.25,1.78,3712.59
+Combined Improvement,12.68,12.5,18.34,1.66,11.56,24137.59
