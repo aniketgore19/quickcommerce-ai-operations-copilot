@@ -20,13 +20,23 @@ from agent.tools import (
 # 1. LOAD GEMINI API KEY
 # --------------------------------------------------
 
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
+# First, try loading the API key from the local environment
 api_key = os.getenv("GEMINI_API_KEY")
 
+# If not available, try Streamlit Cloud Secrets
 if not api_key:
-    raise ValueError("Gemini API key not found in .env")
+    try:
+        import streamlit as st
+        api_key = st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        api_key = None
+
+if not api_key:
+    raise ValueError("Gemini API key not found. Configure .env or Streamlit Secrets.")
 
 
 # --------------------------------------------------
